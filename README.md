@@ -18,11 +18,11 @@
   <br>
   📚 I’m currently learning Data Analysis with Python (Pandas, Matplotlib, & Seaborn).
   <br>
-  📝 I use **Notion** for organizing tasks, structuring professional reports, and documenting my learning journey.
+  📝 I use Notion for organizing tasks, structuring professional reports, and documenting my learning journey.
   <br>
   🎨 I also have a solid foundational background in HTML, CSS, Tailwind CSS, and On-Page SEO.
   <br>
-  📫 How to reach me: <a href="mailto:<olaabushaban2003>@gmail.com"><YOUR_EMAIL>@gmail.com</a>
+  📫 How to reach me: <a href="mailto:olaabushaban2003@gmail.com">olaabushaban2003@gmail.com</a>
 </p>
 
 <hr>
